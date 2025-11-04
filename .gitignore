@@ -1,0 +1,22 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Environments
+venv/
+.venv/
+
+# Local config
+.env
+
+# Credentials (keep local, never commit)
+telegrambotproject-*.json
+config/*.json
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+*.code-workspace
+
+# Personal docs
+*.docx

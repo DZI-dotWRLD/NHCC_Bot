@@ -1,0 +1,2 @@
+"""NHCC Bot package."""
+
